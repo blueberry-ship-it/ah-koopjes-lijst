@@ -1,0 +1,56 @@
+name: AH-bot avondcheck
+
+# Kijkt of de bot op de PC vanavond de koopjeslijst heeft bijgewerkt.
+# Zo niet, dan mislukt deze run en stuurt GitHub een mail. Praat niet met AH.
+on:
+  schedule:
+    - cron: "17 21 * * *"
+      timezone: "Europe/Amsterdam"
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Expres laten mislukken, om de mail te testen"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Heeft de bot gedraaid?
+        env:
+          TEST: ${{ inputs.test }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+
+          if os.environ.get("TEST") == "true":
+              sys.exit("Dit is een test. Kreeg je hier een mail van, dan werkt de bewaker.")
+          nu = datetime.now(ZoneInfo("Europe/Amsterdam"))
+          dag = nu - timedelta(days=1) if nu.hour < 12 else nu      # GitHub kan uren te laat starten
+          avond = dag.replace(hour=18, minute=0, second=0, microsecond=0)
+          maandag = (dag - timedelta(days=dag.weekday())).replace(hour=0, minute=0, second=0, microsecond=0)
+          lijst = json.load(open("deals.json", encoding="utf-8"))
+
+          def moment(sleutel):
+              try:
+                  return datetime.fromisoformat(lijst[sleutel])
+              except (KeyError, TypeError, ValueError):
+                  return datetime(2000, 1, 1, tzinfo=nu.tzinfo)
+
+          mis = []
+          if moment("koopjesAt") < avond:
+              mis.append(f"De koopjes zijn vanavond niet bijgewerkt. Laatste keer: {moment('koopjesAt'):%d-%m %H:%M}.")
+          if moment("bonusAt") < maandag:
+              mis.append(f"De bonus van deze week ontbreekt. Laatste keer: {moment('bonusAt'):%d-%m %H:%M}.")
+          if mis:
+              sys.exit("\n".join(mis + ["Staat je PC aan en ben je ingelogd? Start daarna STATUS.bat."]))
+          print("De bot heeft vanavond gewoon gedraaid.")
+          PY
