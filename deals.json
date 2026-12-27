@@ -1,22 +1,6 @@
 {
  "bonus": [
   {
-   "t": "Red Bull editions",
-   "g": "Favoriet",
-   "k": 81,
-   "nu": 1.37,
-   "was": 7.16,
-   "a": "4 voor 5.49",
-   "e": "",
-   "n": null,
-   "tht": null,
-   "box": true,
-   "act": false,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/bonus"
-  },
-  {
    "t": "Robijn Quickwash",
    "g": "Wasmiddel",
    "k": 67,
@@ -81,6 +65,22 @@
    "u": "https://www.ah.nl/producten/product/wi168829"
   },
   {
+   "t": "Bibigo Gyoza chicken",
+   "g": "Vast product",
+   "k": 50,
+   "nu": 2.25,
+   "was": 4.49,
+   "a": "1 + 1 GRATIS",
+   "e": "€7,50/kg",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus/groep/826018"
+  },
+  {
    "t": "Ariel",
    "g": "Wasmiddel",
    "k": 50,
@@ -129,11 +129,11 @@
    "u": "https://www.ah.nl/bonus"
   },
   {
-   "t": "Grana Padano van de",
+   "t": "Grana Padano",
    "g": "Favoriet",
    "k": 25,
-   "nu": 5.39,
-   "was": 7.18,
+   "nu": 2.69,
+   "was": 3.59,
    "a": "2e halve prijs",
    "e": "",
    "n": null,
@@ -161,6 +161,22 @@
    "u": "https://www.ah.nl/bonus/groep/825968"
   },
   {
+   "t": "Red Bull editions",
+   "g": "Favoriet",
+   "k": 23,
+   "nu": 1.37,
+   "was": 1.79,
+   "a": "4 voor 5.49",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus"
+  },
+  {
    "t": "Gillette",
    "g": "Duur spul",
    "k": 50,
@@ -177,22 +193,6 @@
    "u": "https://www.ah.nl/bonus/groep/836068"
   },
   {
-   "t": "Ben & Jerry's",
-   "g": "Snack",
-   "k": 50,
-   "nu": 2.39,
-   "was": 4.78,
-   "a": "1+1 gratis",
-   "e": "",
-   "n": null,
-   "tht": null,
-   "box": true,
-   "act": false,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/bonus"
-  },
-  {
    "t": "Page vochtig toiletpapier",
    "g": "Duur spul",
    "k": 50,
@@ -207,6 +207,54 @@
    "v": true,
    "b": false,
    "u": "https://www.ah.nl/bonus/groep/825944"
+  },
+  {
+   "t": "Coca-Cola Lime zero sugar",
+   "g": "Vast product",
+   "k": 36,
+   "nu": 0.57,
+   "was": 0.89,
+   "a": "8 VOOR 4.59",
+   "e": "€2,28/liter",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/bonus/groep/826007"
+  },
+  {
+   "t": "Ben & Jerry's",
+   "g": "Snack",
+   "k": 50,
+   "nu": 1.2,
+   "was": 2.39,
+   "a": "1+1 gratis",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus"
+  },
+  {
+   "t": "Verse ananas stukjes",
+   "g": "Vast product",
+   "k": 33,
+   "nu": 2.0,
+   "was": 2.99,
+   "a": "2 VOOR 3.99",
+   "e": "€8,00/kg",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus/groep/825805"
   },
   {
    "t": "Tony's Chocolonely melk",
@@ -241,6 +289,22 @@
    "u": "https://www.ah.nl/bonus/groep/836072"
   },
   {
+   "t": "Unox Romige tomatensoep",
+   "g": "Vast product",
+   "k": 33,
+   "nu": 2.34,
+   "was": 3.49,
+   "a": "2 + 1 GRATIS",
+   "e": "€4,11/liter",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus/groep/826016"
+  },
+  {
    "t": "Gebakken vis",
    "g": "Vis",
    "k": 25,
@@ -271,6 +335,70 @@
    "v": true,
    "b": false,
    "u": "https://www.ah.nl/bonus/groep/825871"
+  },
+  {
+   "t": "Snoepgroente tomaat",
+   "g": "Vast product",
+   "k": 24,
+   "nu": 1.67,
+   "was": 2.19,
+   "a": "3 VOOR 5.00",
+   "e": "€6,68/kg",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus/groep/836208"
+  },
+  {
+   "t": "Lay's Sensations mature",
+   "g": "Vast product",
+   "k": 20,
+   "nu": 2.0,
+   "was": 2.49,
+   "a": "2 VOOR 3.99",
+   "e": "€13,33/kg",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus/groep/825924"
+  },
+  {
+   "t": "Witte kaas olijven",
+   "g": "Vast product",
+   "k": 16,
+   "nu": 2.0,
+   "was": 2.39,
+   "a": "3 VOOR 5.99",
+   "e": "€15,38/kg",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/bonus/groep/826014"
+  },
+  {
+   "t": "Tex-mex geraspte kaas",
+   "g": "Vast product",
+   "k": 10,
+   "nu": 2.5,
+   "was": 2.79,
+   "a": "2 VOOR 5.00",
+   "e": "€16,67/kg",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus/groep/825837"
   }
  ],
  "koopjes": [
@@ -327,8 +455,8 @@
   "2026-12-28",
   "2027-01-03"
  ],
- "bonusAt": "2026-12-28T00:27+01:00",
- "at": "2026-12-27T23:28:06Z",
+ "bonusAt": "2026-12-28T00:33+01:00",
+ "at": "2026-12-27T23:34:39Z",
  "winkel": "AH Westerkade",
  "koopjesAt": "2026-12-28T00:28+01:00"
 }
