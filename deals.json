@@ -1,7 +1,7 @@
 {
  "bonus": [
   {
-   "t": "Alle Robijn Quickwash en Klein & Krachtig 22-24 wasbeurten",
+   "t": "Robijn Quickwash",
    "g": "Wasmiddel",
    "k": 67,
    "nu": 5.18,
@@ -17,12 +17,12 @@
    "u": "https://www.ah.nl/bonus/groep/825884"
   },
   {
-   "t": "Alle Page toiletpapier compleet schoon 40 rollen of kussenzacht 32 rol",
+   "t": "Page toiletpapier",
    "g": "Duur spul",
    "k": 58,
    "nu": 11.99,
    "was": 28.33,
-   "a": "VOOR 11.99",
+   "a": "",
    "e": "€0,30/stuk",
    "n": null,
    "tht": null,
@@ -33,12 +33,12 @@
    "u": "https://www.ah.nl/bonus/groep/825929"
   },
   {
-   "t": "AH Gerookte zalmsnippers 200 gram",
+   "t": "Gerookte zalmsnippers",
    "g": "Vis",
    "k": 50,
    "nu": 3.75,
    "was": 7.49,
-   "a": "50% korting",
+   "a": "",
    "e": "",
    "n": null,
    "tht": null,
@@ -49,7 +49,7 @@
    "u": "https://www.ah.nl/producten/product/wi168829"
   },
   {
-   "t": "Alle Ariel",
+   "t": "Ariel",
    "g": "Wasmiddel",
    "k": 50,
    "nu": 5.0,
@@ -65,7 +65,7 @@
    "u": "https://www.ah.nl/bonus/groep/825976"
   },
   {
-   "t": "Alle Gliss en Syoss shampoo en conditioners",
+   "t": "Gliss en Syoss shampoo",
    "g": "Duur spul",
    "k": 60,
    "nu": 1.72,
@@ -81,7 +81,7 @@
    "u": "https://www.ah.nl/bonus/groep/826008"
   },
   {
-   "t": "Alle Dreft vaatwascapsules",
+   "t": "Dreft vaatwascapsules",
    "g": "Duur spul",
    "k": 50,
    "nu": 3.5,
@@ -97,12 +97,12 @@
    "u": "https://www.ah.nl/bonus/groep/825968"
   },
   {
-   "t": "Alle Gillette*",
+   "t": "Gillette",
    "g": "Duur spul",
    "k": 50,
    "nu": 1.77,
    "was": 3.55,
-   "a": "50% KORTING",
+   "a": "",
    "e": "€8,85/liter",
    "n": null,
    "tht": null,
@@ -113,7 +113,7 @@
    "u": "https://www.ah.nl/bonus/groep/836068"
   },
   {
-   "t": "Ben & Jerry's en Hertog mini-pints",
+   "t": "Ben & Jerry's",
    "g": "Snack",
    "k": 50,
    "nu": 2.39,
@@ -129,12 +129,12 @@
    "u": "https://www.ah.nl/bonus"
   },
   {
-   "t": "Alle Page vochtig toiletpapier 38 stuks",
+   "t": "Page vochtig toiletpapier",
    "g": "Duur spul",
    "k": 50,
    "nu": 0.99,
    "was": 1.99,
-   "a": "VOOR 0.99",
+   "a": "",
    "e": "€0,03/stuk",
    "n": null,
    "tht": null,
@@ -145,12 +145,12 @@
    "u": "https://www.ah.nl/bonus/groep/825944"
   },
   {
-   "t": "Tony's Chocolonely melk crunchy-popcornsmaak 180 gram",
+   "t": "Tony's Chocolonely melk",
    "g": "Snack",
    "k": 50,
    "nu": 2.35,
    "was": 4.69,
-   "a": "50% korting",
+   "a": "",
    "e": "",
    "n": null,
    "tht": null,
@@ -161,12 +161,12 @@
    "u": "https://www.ah.nl/producten/product/wi625386"
   },
   {
-   "t": "Alle Claro chocoladerepen 80 gram",
+   "t": "Claro chocoladerepen",
    "g": "Snack",
    "k": 50,
    "nu": 2.0,
    "was": 3.99,
-   "a": "50% KORTING",
+   "a": "",
    "e": "€25,00/kg",
    "n": null,
    "tht": null,
@@ -177,12 +177,12 @@
    "u": "https://www.ah.nl/bonus/groep/836072"
   },
   {
-   "t": "AH Gebakken vis",
+   "t": "Gebakken vis",
    "g": "Vis",
    "k": 25,
    "nu": 3.88,
    "was": 5.18,
-   "a": "25% KORTING",
+   "a": "",
    "e": "€13,86/kg",
    "n": null,
    "tht": null,
@@ -193,12 +193,12 @@
    "u": "https://www.ah.nl/bonus/groep/825846"
   },
   {
-   "t": "AH Gerookte forel",
+   "t": "Gerookte forel",
    "g": "Vis",
    "k": 25,
    "nu": 2.59,
    "was": 3.45,
-   "a": "25% KORTING",
+   "a": "",
    "e": "€11,77/kg",
    "n": null,
    "tht": null,
@@ -279,8 +279,8 @@
   "2026-12-28",
   "2027-01-03"
  ],
- "bonusAt": "2026-12-28T00:12+01:00",
- "at": "2026-12-27T23:13:05Z",
+ "bonusAt": "2026-12-28T00:16+01:00",
+ "at": "2026-12-27T23:17:14Z",
  "winkel": "AH Westerkade",
  "koopjesAt": "2026-12-28T00:13+01:00"
 }
