@@ -209,12 +209,78 @@
    "u": "https://www.ah.nl/bonus/groep/825871"
   }
  ],
- "koopjes": [],
+ "koopjes": [
+  {
+   "t": "Arla Skyr kokos yoghurt 0% vet",
+   "g": "Zuivel en eieren",
+   "k": 40,
+   "nu": 1.37,
+   "was": 2.29,
+   "a": "",
+   "e": "€3,04/kg",
+   "n": 3,
+   "tht": "2026-12-28",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi550202"
+  },
+  {
+   "t": "Arla Biologisch volle yoghurt",
+   "g": "Zuivel en eieren",
+   "k": 40,
+   "nu": 1.25,
+   "was": 2.09,
+   "a": "",
+   "e": "€1,25/liter",
+   "n": 3,
+   "tht": "2026-12-28",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi419846"
+  },
+  {
+   "t": "Activia Kefir naturel",
+   "g": "Zuivel en eieren",
+   "k": 40,
+   "nu": 1.01,
+   "was": 1.69,
+   "a": "",
+   "e": "€2,93/kg",
+   "n": 1,
+   "tht": "2026-12-28",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi585858"
+  },
+  {
+   "t": "AH Biologisch Notenmix ongebrand",
+   "g": "Noten en zaden",
+   "k": 40,
+   "nu": 4.19,
+   "was": 6.99,
+   "a": "",
+   "e": "€11,97/kg",
+   "n": 1,
+   "tht": "2026-12-31",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi469384"
+  }
+ ],
  "week": [
   "2026-12-28",
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T00:12+01:00",
- "at": "2026-12-27T23:13:02Z",
- "winkel": "AH Westerkade"
+ "at": "2026-12-27T23:13:05Z",
+ "winkel": "AH Westerkade",
+ "koopjesAt": "2026-12-28T00:13+01:00"
 }
