@@ -1,6 +1,22 @@
 {
  "bonus": [
   {
+   "t": "Red Bull editions",
+   "g": "Favoriet",
+   "k": 81,
+   "nu": 1.37,
+   "was": 7.16,
+   "a": "4 voor 5.49",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus"
+  },
+  {
    "t": "Robijn Quickwash",
    "g": "Wasmiddel",
    "k": 67,
@@ -15,6 +31,22 @@
    "v": true,
    "b": false,
    "u": "https://www.ah.nl/bonus/groep/825884"
+  },
+  {
+   "t": "Snack-a-jacks",
+   "g": "Favoriet",
+   "k": 42,
+   "nu": 1.5,
+   "was": 2.59,
+   "a": "",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus"
   },
   {
    "t": "Page toiletpapier",
@@ -79,6 +111,38 @@
    "v": true,
    "b": false,
    "u": "https://www.ah.nl/bonus/groep/826008"
+  },
+  {
+   "t": "Iliada extra vierge",
+   "g": "Favoriet",
+   "k": 25,
+   "nu": 6.74,
+   "was": 8.99,
+   "a": "",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus"
+  },
+  {
+   "t": "Grana Padano van de",
+   "g": "Favoriet",
+   "k": 25,
+   "nu": 5.39,
+   "was": 7.18,
+   "a": "2e halve prijs",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/bonus"
   },
   {
    "t": "Dreft vaatwascapsules",
@@ -263,8 +327,8 @@
   "2026-12-28",
   "2027-01-03"
  ],
- "bonusAt": "2026-12-28T00:16+01:00",
- "at": "2026-12-27T23:17:17Z",
+ "bonusAt": "2026-12-28T00:27+01:00",
+ "at": "2026-12-27T23:28:04Z",
  "winkel": "AH Westerkade",
  "koopjesAt": "2026-12-28T00:17+01:00"
 }
