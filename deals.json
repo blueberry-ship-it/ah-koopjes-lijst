@@ -606,7 +606,7 @@
    "was": 1.09,
    "a": "",
    "e": "€0,66/kg",
-   "n": 15,
+   "n": 14,
    "tht": "2026-12-28",
    "box": false,
    "act": null,
@@ -691,7 +691,7 @@
    "was": 2.39,
    "a": "",
    "e": "€1,80/kg",
-   "n": 2,
+   "n": 1,
    "tht": "2026-12-28",
    "box": false,
    "act": null,
@@ -749,23 +749,6 @@
    "v": false,
    "b": false,
    "u": "https://www.ah.nl/producten/product/wi404283"
-  },
-  {
-   "s": "",
-   "t": "Roerbakgroente Italiaans",
-   "g": "Groente",
-   "k": 70,
-   "nu": 0.6,
-   "was": 1.99,
-   "a": "",
-   "e": "€2,40/kg",
-   "n": 1,
-   "tht": "2026-12-28",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi168090"
   },
   {
    "s": "",
@@ -851,6 +834,23 @@
    "v": false,
    "b": false,
    "u": "https://www.ah.nl/producten/product/wi230726"
+  },
+  {
+   "s": "",
+   "t": "Kaneelbroodje",
+   "g": "Vast product",
+   "k": 15,
+   "nu": 0.5,
+   "was": 0.59,
+   "a": "",
+   "e": "",
+   "n": 1,
+   "tht": "2026-12-28",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi468259"
   }
  ],
  "week": [
@@ -858,7 +858,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2026-12-28T18:50:05Z",
+ "at": "2026-12-28T19:20:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-28T19:50+01:00"
+ "koopjesAt": "2026-12-28T20:20+01:00"
 }
