@@ -581,7 +581,8 @@
  ],
  "koopjes": [
   {
-   "t": "Arla Biologisch volle",
+   "s": "",
+   "t": "Arla Biologisch yoghurt",
    "g": "Zuivel en eieren",
    "k": 40,
    "nu": 1.25,
@@ -597,6 +598,7 @@
    "u": "https://www.ah.nl/producten/product/wi419846"
   },
   {
+   "s": "",
    "t": "Activia Kefir naturel",
    "g": "Zuivel en eieren",
    "k": 40,
@@ -613,6 +615,7 @@
    "u": "https://www.ah.nl/producten/product/wi585858"
   },
   {
+   "s": "",
    "t": "Biologisch Notenmix",
    "g": "Noten en zaden",
    "k": 40,
@@ -634,7 +637,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T01:29+01:00",
- "at": "2026-12-28T00:30:17Z",
+ "at": "2026-12-28T00:30:21Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-28T01:03+01:00"
+ "koopjesAt": "2026-12-28T01:30+01:00"
 }
