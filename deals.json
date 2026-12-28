@@ -684,23 +684,6 @@
   },
   {
    "s": "",
-   "t": "Snijbonen",
-   "g": "Groente",
-   "k": 70,
-   "nu": 0.72,
-   "was": 2.39,
-   "a": "",
-   "e": "€1,80/kg",
-   "n": 1,
-   "tht": "2026-12-28",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi165336"
-  },
-  {
-   "s": "",
    "t": "Biologisch Rode kool",
    "g": "Biologische groente",
    "k": 70,
@@ -858,7 +841,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2026-12-28T19:50:03Z",
+ "at": "2026-12-28T20:50:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-28T20:50+01:00"
+ "koopjesAt": "2026-12-28T21:50+01:00"
 }
