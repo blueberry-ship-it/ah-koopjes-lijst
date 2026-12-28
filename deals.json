@@ -582,23 +582,6 @@
  "koopjes": [
   {
    "s": "",
-   "t": "Aardappel partjes",
-   "g": "Vast product",
-   "k": 70,
-   "nu": 0.3,
-   "was": 0.99,
-   "a": "",
-   "e": "€0,67/kg",
-   "n": 1,
-   "tht": "2026-12-28",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi128941"
-  },
-  {
-   "s": "",
    "t": "Activia Yoghurt vezels",
    "g": "Zuivel en eieren",
    "k": 70,
@@ -623,7 +606,7 @@
    "was": 1.49,
    "a": "",
    "e": "€2,97/kg",
-   "n": 4,
+   "n": 3,
    "tht": "2026-12-28",
    "box": false,
    "act": null,
@@ -718,6 +701,23 @@
   },
   {
    "s": "",
+   "t": "Slaverrijker sojabonen",
+   "g": "Peulvruchten",
+   "k": 40,
+   "nu": 1.43,
+   "was": 2.39,
+   "a": "",
+   "e": "€11,92/kg",
+   "n": 1,
+   "tht": "2026-12-28",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi525266"
+  },
+  {
+   "s": "",
    "t": "Vers geperst sap",
    "g": "Verse sappen",
    "k": 40,
@@ -739,7 +739,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2026-12-28T15:20:03Z",
+ "at": "2026-12-28T15:50:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-28T16:20+01:00"
+ "koopjesAt": "2026-12-28T16:50+01:00"
 }
