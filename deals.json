@@ -1,6 +1,7 @@
 {
  "bonus": [
   {
+   "s": "bsnack-a-jacks",
    "t": "Snack-a-jacks",
    "g": "Favoriet",
    "k": 42,
@@ -17,6 +18,24 @@
    "u": "https://www.ah.nl/bonusbox"
   },
   {
+   "s": "bben & jerry's en hertog mini-pints",
+   "t": "Ben & Jerry's",
+   "g": "Vast product",
+   "k": 50,
+   "nu": 1.2,
+   "was": 2.39,
+   "a": "1+1 gratis",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi515695"
+  },
+  {
+   "s": "",
    "t": "Page toiletpapier",
    "g": "Duur spul",
    "k": 58,
@@ -33,6 +52,7 @@
    "u": "https://www.ah.nl/producten/product/wi166694"
   },
   {
+   "s": "",
    "t": "Gerookte zalmsnippers",
    "g": "Vis",
    "k": 50,
@@ -49,12 +69,13 @@
    "u": "https://www.ah.nl/producten/product/wi168829"
   },
   {
+   "s": "",
    "t": "Bibigo Gyoza chicken",
    "g": "Vast product",
    "k": 50,
    "nu": 2.25,
    "was": 4.49,
-   "a": "1 + 1 GRATIS",
+   "a": "1+1 GRATIS",
    "e": "€7,50/kg",
    "n": null,
    "tht": null,
@@ -65,12 +86,13 @@
    "u": "https://www.ah.nl/producten/product/wi565210"
   },
   {
+   "s": "",
    "t": "Gliss en Syoss shampoo",
    "g": "Duur spul",
    "k": 60,
    "nu": 1.72,
    "was": 4.29,
-   "a": "2 + 3 GRATIS",
+   "a": "2+3 GRATIS",
    "e": "€6,88/liter",
    "n": null,
    "tht": null,
@@ -81,12 +103,13 @@
    "u": "https://www.ah.nl/producten/product/wi113139"
   },
   {
-   "t": "Iliada extra vierge",
-   "g": "Favoriet",
-   "k": 25,
-   "nu": 6.74,
-   "was": 8.99,
-   "a": "",
+   "s": "bpepsi treats 33cl",
+   "t": "Pepsi treats",
+   "g": "Vast product",
+   "k": 40,
+   "nu": 0.65,
+   "was": 1.09,
+   "a": "2 voor 1.29",
    "e": "",
    "n": null,
    "tht": null,
@@ -97,6 +120,58 @@
    "u": "https://www.ah.nl/bonusbox"
   },
   {
+   "s": "",
+   "t": "Oral-B elektrisch poetsen",
+   "g": "Tandverzorging",
+   "k": 50,
+   "nu": 11.99,
+   "was": 23.99,
+   "a": "",
+   "e": "€3,00/stuk",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi483240"
+  },
+  {
+   "s": "",
+   "t": "Lucovitaal",
+   "g": "Supplementen",
+   "k": 50,
+   "nu": 3.5,
+   "was": 6.99,
+   "a": "1+1 GRATIS",
+   "e": "€0,06/stuk",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi557321"
+  },
+  {
+   "s": "biliada extra vierge olijfolie",
+   "t": "Iliada Kalamata olijfolie",
+   "g": "Favoriet",
+   "k": 25,
+   "nu": 3.97,
+   "was": 5.29,
+   "a": "",
+   "e": "€15,88/liter",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": true,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi227146"
+  },
+  {
+   "s": "bah grana padano van de zelfbediening",
    "t": "Grana Padano",
    "g": "Favoriet",
    "k": 25,
@@ -113,12 +188,13 @@
    "u": "https://www.ah.nl/bonusbox"
   },
   {
+   "s": "",
    "t": "Dreft vaatwascapsules",
    "g": "Duur spul",
    "k": 50,
    "nu": 3.5,
    "was": 6.99,
-   "a": "1 + 1 GRATIS",
+   "a": "1+1 GRATIS",
    "e": "€7,00/liter",
    "n": null,
    "tht": null,
@@ -129,6 +205,7 @@
    "u": "https://www.ah.nl/producten/product/wi587716"
   },
   {
+   "s": "bred bull editions 250 ml",
    "t": "Red Bull editions",
    "g": "Favoriet",
    "k": 23,
@@ -145,6 +222,7 @@
    "u": "https://www.ah.nl/bonusbox"
   },
   {
+   "s": "",
    "t": "Gillette",
    "g": "Duur spul",
    "k": 50,
@@ -161,6 +239,7 @@
    "u": "https://www.ah.nl/producten/product/wi42616"
   },
   {
+   "s": "",
    "t": "Page vochtig toiletpapier",
    "g": "Duur spul",
    "k": 50,
@@ -177,6 +256,7 @@
    "u": "https://www.ah.nl/producten/product/wi101016"
   },
   {
+   "s": "",
    "t": "Coca-Cola Lime zero sugar",
    "g": "Vast product",
    "k": 36,
@@ -193,22 +273,7 @@
    "u": "https://www.ah.nl/producten/product/wi589016"
   },
   {
-   "t": "Ben & Jerry's",
-   "g": "Snack",
-   "k": 50,
-   "nu": 1.2,
-   "was": 2.39,
-   "a": "1+1 gratis",
-   "e": "",
-   "n": null,
-   "tht": null,
-   "box": true,
-   "act": false,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/bonusbox"
-  },
-  {
+   "s": "",
    "t": "Verse ananas stukjes",
    "g": "Vast product",
    "k": 33,
@@ -225,6 +290,7 @@
    "u": "https://www.ah.nl/producten/product/wi133713"
   },
   {
+   "s": "",
    "t": "Tony's Chocolonely melk",
    "g": "Snack",
    "k": 50,
@@ -241,6 +307,7 @@
    "u": "https://www.ah.nl/producten/product/wi625386"
   },
   {
+   "s": "",
    "t": "Claro chocoladerepen",
    "g": "Snack",
    "k": 50,
@@ -257,12 +324,64 @@
    "u": "https://www.ah.nl/producten/product/wi599865"
   },
   {
+   "s": "",
+   "t": "Excellent robuuste chips",
+   "g": "Snack",
+   "k": 50,
+   "nu": 0.65,
+   "was": 1.29,
+   "a": "",
+   "e": "€3,25/kg",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi628080"
+  },
+  {
+   "s": "bmelkunie breaker",
+   "t": "Melkunie Breaker",
+   "g": "Vast product",
+   "k": 26,
+   "nu": 1.25,
+   "was": 1.69,
+   "a": "2 voor 2.50",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi216244"
+  },
+  {
+   "s": "",
+   "t": "Care vitamines, mineralen",
+   "g": "Supplementen",
+   "k": 40,
+   "nu": 1.49,
+   "was": 2.49,
+   "a": "",
+   "e": "€0,07/stuk",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi208157"
+  },
+  {
+   "s": "",
    "t": "Unox Romige tomatensoep",
    "g": "Vast product",
    "k": 33,
    "nu": 2.34,
    "was": 3.49,
-   "a": "2 + 1 GRATIS",
+   "a": "2+1 GRATIS",
    "e": "€4,11/liter",
    "n": null,
    "tht": null,
@@ -273,6 +392,41 @@
    "u": "https://www.ah.nl/producten/product/wi123848"
   },
   {
+   "s": "",
+   "t": "Elmex",
+   "g": "Tandverzorging",
+   "k": 40,
+   "nu": 0.95,
+   "was": 1.59,
+   "a": "3+2 GRATIS",
+   "e": "€0,47/stuk",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi612832"
+  },
+  {
+   "s": "bah muffins",
+   "t": "Muffins",
+   "g": "Vast product",
+   "k": 25,
+   "nu": 0.97,
+   "was": 1.29,
+   "a": "",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi230758"
+  },
+  {
+   "s": "",
    "t": "Gebakken vis",
    "g": "Vis",
    "k": 25,
@@ -289,6 +443,7 @@
    "u": "https://www.ah.nl/producten/product/wi51336"
   },
   {
+   "s": "",
    "t": "Gerookte forel",
    "g": "Vis",
    "k": 25,
@@ -305,6 +460,41 @@
    "u": "https://www.ah.nl/producten/product/wi613084"
   },
   {
+   "s": "bremia saus 500 ml",
+   "t": "Remia saus",
+   "g": "Vast product",
+   "k": 20,
+   "nu": 1.75,
+   "was": 2.19,
+   "a": "",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi589869"
+  },
+  {
+   "s": "",
+   "t": "Mandarijnen",
+   "g": "Fruit",
+   "k": 30,
+   "nu": 2.0,
+   "was": 2.85,
+   "a": "",
+   "e": "€3,08/kg",
+   "n": null,
+   "tht": null,
+   "box": false,
+   "act": null,
+   "v": true,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi585725"
+  },
+  {
+   "s": "",
    "t": "Snoepgroente tomaat",
    "g": "Vast product",
    "k": 24,
@@ -321,7 +511,8 @@
    "u": "https://www.ah.nl/producten/product/wi490796"
   },
   {
-   "t": "Lay's Sensations mature",
+   "s": "",
+   "t": "Lay's Sensations",
    "g": "Vast product",
    "k": 20,
    "nu": 2.0,
@@ -337,6 +528,24 @@
    "u": "https://www.ah.nl/producten/product/wi590925"
   },
   {
+   "s": "bah verse sappen en smoothies 500 ml",
+   "t": "Verse sappen en smoothies",
+   "g": "Vast product",
+   "k": 15,
+   "nu": 2.2,
+   "was": 2.59,
+   "a": "",
+   "e": "",
+   "n": null,
+   "tht": null,
+   "box": true,
+   "act": false,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi130276"
+  },
+  {
+   "s": "",
    "t": "Witte kaas olijven",
    "g": "Vast product",
    "k": 16,
@@ -353,6 +562,7 @@
    "u": "https://www.ah.nl/producten/product/wi605181"
   },
   {
+   "s": "",
    "t": "Tex-mex geraspte kaas",
    "g": "Vast product",
    "k": 10,
@@ -423,8 +633,8 @@
   "2026-12-28",
   "2027-01-03"
  ],
- "bonusAt": "2026-12-28T01:02+01:00",
- "at": "2026-12-28T00:03:17Z",
+ "bonusAt": "2026-12-28T01:29+01:00",
+ "at": "2026-12-28T00:30:17Z",
  "winkel": "AH Westerkade",
  "koopjesAt": "2026-12-28T01:03+01:00"
 }
