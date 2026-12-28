@@ -640,7 +640,7 @@
    "was": 2.09,
    "a": "",
    "e": "€0,63/liter",
-   "n": 3,
+   "n": 1,
    "tht": "2026-12-28",
    "box": false,
    "act": null,
@@ -834,6 +834,23 @@
    "v": false,
    "b": false,
    "u": "https://www.ah.nl/producten/product/wi469384"
+  },
+  {
+   "s": "",
+   "t": "Maple pecan vlechtbrood",
+   "g": "Vast product",
+   "k": 14,
+   "nu": 0.59,
+   "was": 0.69,
+   "a": "",
+   "e": "",
+   "n": 1,
+   "tht": "2026-12-28",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi230726"
   }
  ],
  "week": [
@@ -841,7 +858,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2026-12-28T18:20:03Z",
+ "at": "2026-12-28T18:50:05Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-28T19:20+01:00"
+ "koopjesAt": "2026-12-28T19:50+01:00"
 }
