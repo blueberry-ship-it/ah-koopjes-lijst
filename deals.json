@@ -1,22 +1,6 @@
 {
  "bonus": [
   {
-   "t": "Robijn Quickwash",
-   "g": "Wasmiddel",
-   "k": 67,
-   "nu": 5.18,
-   "was": 15.69,
-   "a": "1 + 2 GRATIS",
-   "e": "€0,24/wasbeurt",
-   "n": null,
-   "tht": null,
-   "box": false,
-   "act": null,
-   "v": true,
-   "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825884"
-  },
-  {
    "t": "Snack-a-jacks",
    "g": "Favoriet",
    "k": 42,
@@ -30,7 +14,7 @@
    "act": false,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus"
+   "u": "https://www.ah.nl/bonusbox"
   },
   {
    "t": "Page toiletpapier",
@@ -46,7 +30,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825929"
+   "u": "https://www.ah.nl/producten/product/wi166694"
   },
   {
    "t": "Gerookte zalmsnippers",
@@ -78,23 +62,7 @@
    "act": null,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/826018"
-  },
-  {
-   "t": "Ariel",
-   "g": "Wasmiddel",
-   "k": 50,
-   "nu": 5.0,
-   "was": 9.99,
-   "a": "1 + 1 GRATIS",
-   "e": "€6,67/liter",
-   "n": null,
-   "tht": null,
-   "box": false,
-   "act": null,
-   "v": true,
-   "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825976"
+   "u": "https://www.ah.nl/producten/product/wi565210"
   },
   {
    "t": "Gliss en Syoss shampoo",
@@ -110,7 +78,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/826008"
+   "u": "https://www.ah.nl/producten/product/wi113139"
   },
   {
    "t": "Iliada extra vierge",
@@ -126,7 +94,7 @@
    "act": false,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus"
+   "u": "https://www.ah.nl/bonusbox"
   },
   {
    "t": "Grana Padano",
@@ -142,7 +110,7 @@
    "act": false,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus"
+   "u": "https://www.ah.nl/bonusbox"
   },
   {
    "t": "Dreft vaatwascapsules",
@@ -158,7 +126,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825968"
+   "u": "https://www.ah.nl/producten/product/wi587716"
   },
   {
    "t": "Red Bull editions",
@@ -174,7 +142,7 @@
    "act": false,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus"
+   "u": "https://www.ah.nl/bonusbox"
   },
   {
    "t": "Gillette",
@@ -190,7 +158,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/836068"
+   "u": "https://www.ah.nl/producten/product/wi42616"
   },
   {
    "t": "Page vochtig toiletpapier",
@@ -206,7 +174,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825944"
+   "u": "https://www.ah.nl/producten/product/wi101016"
   },
   {
    "t": "Coca-Cola Lime zero sugar",
@@ -222,7 +190,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/826007"
+   "u": "https://www.ah.nl/producten/product/wi589016"
   },
   {
    "t": "Ben & Jerry's",
@@ -238,7 +206,7 @@
    "act": false,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus"
+   "u": "https://www.ah.nl/bonusbox"
   },
   {
    "t": "Verse ananas stukjes",
@@ -254,7 +222,7 @@
    "act": null,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825805"
+   "u": "https://www.ah.nl/producten/product/wi133713"
   },
   {
    "t": "Tony's Chocolonely melk",
@@ -286,7 +254,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/836072"
+   "u": "https://www.ah.nl/producten/product/wi599865"
   },
   {
    "t": "Unox Romige tomatensoep",
@@ -302,7 +270,7 @@
    "act": null,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/826016"
+   "u": "https://www.ah.nl/producten/product/wi123848"
   },
   {
    "t": "Gebakken vis",
@@ -318,7 +286,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825846"
+   "u": "https://www.ah.nl/producten/product/wi51336"
   },
   {
    "t": "Gerookte forel",
@@ -334,7 +302,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825871"
+   "u": "https://www.ah.nl/producten/product/wi613084"
   },
   {
    "t": "Snoepgroente tomaat",
@@ -350,7 +318,7 @@
    "act": null,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/836208"
+   "u": "https://www.ah.nl/producten/product/wi490796"
   },
   {
    "t": "Lay's Sensations mature",
@@ -366,7 +334,7 @@
    "act": null,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825924"
+   "u": "https://www.ah.nl/producten/product/wi590925"
   },
   {
    "t": "Witte kaas olijven",
@@ -382,7 +350,7 @@
    "act": null,
    "v": true,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/826014"
+   "u": "https://www.ah.nl/producten/product/wi605181"
   },
   {
    "t": "Tex-mex geraspte kaas",
@@ -398,7 +366,7 @@
    "act": null,
    "v": false,
    "b": false,
-   "u": "https://www.ah.nl/bonus/groep/825837"
+   "u": "https://www.ah.nl/producten/product/wi478232"
   }
  ],
  "koopjes": [
@@ -455,8 +423,8 @@
   "2026-12-28",
   "2027-01-03"
  ],
- "bonusAt": "2026-12-28T00:33+01:00",
- "at": "2026-12-27T23:34:42Z",
+ "bonusAt": "2026-12-28T01:02+01:00",
+ "at": "2026-12-28T00:03:14Z",
  "winkel": "AH Westerkade",
  "koopjesAt": "2026-12-28T00:34+01:00"
 }
