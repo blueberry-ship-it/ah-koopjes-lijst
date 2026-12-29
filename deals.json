@@ -650,23 +650,6 @@
   },
   {
    "s": "",
-   "t": "Groentesoep verspakket",
-   "g": "Uitschieter",
-   "k": 76,
-   "nu": 1.17,
-   "was": 4.89,
-   "a": "",
-   "e": "",
-   "n": 1,
-   "tht": "2026-12-29",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi198387"
-  },
-  {
-   "s": "",
    "t": "Biologisch Zuurkool",
    "g": "Biologische groente",
    "k": 70,
@@ -742,7 +725,7 @@
    "was": 0.79,
    "a": "",
    "e": "€2,35/kg",
-   "n": 5,
+   "n": 4,
    "tht": "2026-12-29",
    "box": false,
    "act": null,
@@ -759,7 +742,7 @@
    "was": 1.09,
    "a": "",
    "e": "€1,44/kg",
-   "n": 3,
+   "n": 2,
    "tht": "2026-12-29",
    "box": false,
    "act": null,
@@ -807,7 +790,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2026-12-29T17:50:03Z",
+ "at": "2026-12-29T18:20:04Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-29T18:50+01:00"
+ "koopjesAt": "2026-12-29T19:20+01:00"
 }
