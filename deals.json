@@ -786,23 +786,6 @@
   },
   {
    "s": "",
-   "t": "Luxe wok Japans",
-   "g": "Groente",
-   "k": 40,
-   "nu": 1.85,
-   "was": 3.09,
-   "a": "",
-   "e": "€4,62/kg",
-   "n": 1,
-   "tht": "2026-12-29",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi185768"
-  },
-  {
-   "s": "",
    "t": "Magere melk",
    "g": "Vast product",
    "k": 25,
@@ -824,7 +807,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2026-12-29T17:43:30Z",
+ "at": "2026-12-29T17:50:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-29T18:43+01:00"
+ "koopjesAt": "2026-12-29T18:50+01:00"
 }
