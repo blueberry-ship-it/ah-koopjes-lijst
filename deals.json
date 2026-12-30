@@ -606,7 +606,7 @@
    "was": 1.79,
    "a": "",
    "e": "€2,68/kg",
-   "n": 4,
+   "n": 1,
    "tht": "2026-12-30",
    "box": false,
    "act": null,
@@ -633,23 +633,6 @@
   },
   {
    "s": "",
-   "t": "Druif blauwe bes appel",
-   "g": "Fruit",
-   "k": 25,
-   "nu": 1.94,
-   "was": 2.59,
-   "a": "",
-   "e": "€14,92/kg",
-   "n": 1,
-   "tht": "2026-12-30",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi561128"
-  },
-  {
-   "s": "",
    "t": "Snijbonen",
    "g": "Groente",
    "k": 25,
@@ -671,7 +654,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2026-12-30T12:00:03Z",
+ "at": "2026-12-30T15:00:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-30T13:00+01:00"
+ "koopjesAt": "2026-12-30T16:00+01:00"
 }
