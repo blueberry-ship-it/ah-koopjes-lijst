@@ -582,6 +582,23 @@
  "koopjes": [
   {
    "s": "",
+   "t": "Magere melk",
+   "g": "Vast product",
+   "k": 70,
+   "nu": 0.36,
+   "was": 1.19,
+   "a": "",
+   "e": "€0,36/liter",
+   "n": 3,
+   "tht": "2026-12-31",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi1516"
+  },
+  {
+   "s": "",
    "t": "Excellent Mini",
    "g": "Vis",
    "k": 40,
@@ -616,23 +633,6 @@
   },
   {
    "s": "",
-   "t": "Magere melk",
-   "g": "Vast product",
-   "k": 40,
-   "nu": 0.71,
-   "was": 1.19,
-   "a": "",
-   "e": "€0,71/liter",
-   "n": 3,
-   "tht": "2026-12-31",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi1516"
-  },
-  {
-   "s": "",
    "t": "Roerbakgroente Italiaans",
    "g": "Groente",
    "k": 40,
@@ -647,6 +647,23 @@
    "v": false,
    "b": false,
    "u": "https://www.ah.nl/producten/product/wi133277"
+  },
+  {
+   "s": "",
+   "t": "Gesneden rode uien",
+   "g": "Groente",
+   "k": 40,
+   "nu": 1.19,
+   "was": 1.99,
+   "a": "",
+   "e": "€7,93/kg",
+   "n": 1,
+   "tht": "2026-12-31",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi404283"
   },
   {
    "s": "",
@@ -698,23 +715,6 @@
    "v": false,
    "b": false,
    "u": "https://www.ah.nl/producten/product/wi628334"
-  },
-  {
-   "s": "",
-   "t": "Gesneden rode uien",
-   "g": "Groente",
-   "k": 25,
-   "nu": 1.49,
-   "was": 1.99,
-   "a": "",
-   "e": "€9,93/kg",
-   "n": 1,
-   "tht": "2026-12-31",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi404283"
   }
  ],
  "week": [
@@ -722,7 +722,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2026-12-31T15:00:03Z",
+ "at": "2026-12-31T15:05:33Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2026-12-31T16:00+01:00"
+ "koopjesAt": "2026-12-31T16:05+01:00"
 }
