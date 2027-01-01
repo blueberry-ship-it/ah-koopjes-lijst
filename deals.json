@@ -684,23 +684,6 @@
   },
   {
    "s": "",
-   "t": "Snoepgroente worteltjes",
-   "g": "Groente",
-   "k": 70,
-   "nu": 0.3,
-   "was": 0.99,
-   "a": "",
-   "e": "€2,00/kg",
-   "n": 1,
-   "tht": "2027-01-01",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi394821"
-  },
-  {
-   "s": "",
    "t": "Slaverrijker sojabonen",
    "g": "Peulvruchten",
    "k": 70,
@@ -773,7 +756,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2027-01-01T18:30:03Z",
+ "at": "2027-01-01T19:30:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2027-01-01T19:30+01:00"
+ "koopjesAt": "2027-01-01T20:30+01:00"
 }
