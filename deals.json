@@ -616,23 +616,6 @@
   },
   {
    "s": "",
-   "t": "Ovenfriet zoete aardappel",
-   "g": "Aardappelen",
-   "k": 25,
-   "nu": 1.64,
-   "was": 2.19,
-   "a": "",
-   "e": "€4,10/kg",
-   "n": 2,
-   "tht": "2027-01-02",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi399571"
-  },
-  {
-   "s": "",
    "t": "Mango geitenkaas S",
    "g": "Fruit",
    "k": 25,
@@ -657,7 +640,7 @@
    "was": 3.09,
    "a": "",
    "e": "€5,80/kg",
-   "n": 2,
+   "n": 1,
    "tht": "2027-01-02",
    "box": false,
    "act": null,
@@ -739,7 +722,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2027-01-02T11:50:03Z",
+ "at": "2027-01-02T12:20:04Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2027-01-02T12:50+01:00"
+ "koopjesAt": "2027-01-02T13:20+01:00"
 }
