@@ -582,6 +582,23 @@
  "koopjes": [
   {
    "s": "",
+   "t": "Rauwkost komkommer",
+   "g": "Groente",
+   "k": 40,
+   "nu": 1.55,
+   "was": 2.59,
+   "a": "",
+   "e": "€10,33/kg",
+   "n": 2,
+   "tht": "2027-01-02",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi197384"
+  },
+  {
+   "s": "",
    "t": "Broccoli",
    "g": "Vast product",
    "k": 25,
@@ -623,7 +640,7 @@
    "was": 3.99,
    "a": "",
    "e": "€14,95/kg",
-   "n": 2,
+   "n": 1,
    "tht": "2027-01-02",
    "box": false,
    "act": null,
@@ -667,23 +684,6 @@
   },
   {
    "s": "",
-   "t": "Rauwkost komkommer",
-   "g": "Groente",
-   "k": 25,
-   "nu": 1.94,
-   "was": 2.59,
-   "a": "",
-   "e": "€12,93/kg",
-   "n": 2,
-   "tht": "2027-01-02",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi197384"
-  },
-  {
-   "s": "",
    "t": "Snijbonen",
    "g": "Groente",
    "k": 25,
@@ -722,7 +722,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2027-01-02T12:20:04Z",
+ "at": "2027-01-02T13:20:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2027-01-02T13:20+01:00"
+ "koopjesAt": "2027-01-02T14:20+01:00"
 }
