@@ -599,6 +599,23 @@
   },
   {
    "s": "",
+   "t": "Kleine",
+   "g": "Groente",
+   "k": 40,
+   "nu": 1.25,
+   "was": 2.09,
+   "a": "",
+   "e": "€7,14/kg",
+   "n": 1,
+   "tht": "2027-01-02",
+   "box": false,
+   "act": null,
+   "v": false,
+   "b": false,
+   "u": "https://www.ah.nl/producten/product/wi441691"
+  },
+  {
+   "s": "",
    "t": "Broccoli",
    "g": "Vast product",
    "k": 25,
@@ -613,23 +630,6 @@
    "v": false,
    "b": false,
    "u": "https://www.ah.nl/producten/product/wi395954"
-  },
-  {
-   "s": "",
-   "t": "Oven & airfryer groente",
-   "g": "Aardappelen",
-   "k": 25,
-   "nu": 2.24,
-   "was": 2.99,
-   "a": "",
-   "e": "€5,60/kg",
-   "n": 1,
-   "tht": "2027-01-02",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi446338"
   },
   {
    "s": "",
@@ -698,23 +698,6 @@
    "v": false,
    "b": false,
    "u": "https://www.ah.nl/producten/product/wi165336"
-  },
-  {
-   "s": "",
-   "t": "Kleine",
-   "g": "Groente",
-   "k": 25,
-   "nu": 1.57,
-   "was": 2.09,
-   "a": "",
-   "e": "€8,97/kg",
-   "n": 1,
-   "tht": "2027-01-02",
-   "box": false,
-   "act": null,
-   "v": false,
-   "b": false,
-   "u": "https://www.ah.nl/producten/product/wi441691"
   }
  ],
  "week": [
@@ -722,7 +705,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2027-01-02T13:20:03Z",
+ "at": "2027-01-02T14:20:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2027-01-02T14:20+01:00"
+ "koopjesAt": "2027-01-02T15:20+01:00"
 }
