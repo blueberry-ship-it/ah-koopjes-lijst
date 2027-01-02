@@ -216,7 +216,7 @@
    "n": null,
    "tht": null,
    "box": true,
-   "act": false,
+   "act": true,
    "v": false,
    "b": false,
    "u": "https://www.ah.nl/bonusbox"
@@ -739,7 +739,7 @@
   "2027-01-03"
  ],
  "bonusAt": "2026-12-28T08:03+01:00",
- "at": "2027-01-02T10:50:03Z",
+ "at": "2027-01-02T11:50:03Z",
  "winkel": "AH Westerkade",
- "koopjesAt": "2027-01-02T11:50+01:00"
+ "koopjesAt": "2027-01-02T12:50+01:00"
 }
